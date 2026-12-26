@@ -1,10 +1,8 @@
 # SEO Master
 
-**Created by [SK MD SOHAIB](https://github.com/).**
+**Created by [SK MD SOHAIB](https://github.com/skmd-sohaib).**
 
-An open-source project built for developers and AI agents. Please retain this creator attribution in redistributed copies and derivative documentation.
-
-**An open, framework-agnostic SEO engineering skill for AI coding agents.**
+An open-source, framework-agnostic SEO engineering skill for AI coding agents.
 
 SEO Master helps compatible agents audit websites, plan improvements, implement safe fixes, and validate technical SEO, on-page SEO, content, structured data, performance, local SEO, ecommerce SEO, and international SEO.
 
@@ -20,38 +18,78 @@ SEO Master helps compatible agents audit websites, plan improvements, implement 
 - Repository-aware implementation and validation workflow.
 - Safety rules: high-impact changes require approval; no spam or fabricated claims.
 
+## Quick install
+
+### Recommended: Skills CLI
+
+Install SEO Master from this GitHub repository into a supported agent:
+
+```bash
+npx skills add https://github.com/skmd-sohaib/seo-master/tree/main/skills/seo-master
+```
+
+The command is interactive. Choose the agent(s) and installation scope when prompted. The Skills CLI supports Claude Code, Codex, Antigravity and many other agents; exact support depends on the installed CLI version and agent.
+
+To target Claude Code explicitly:
+
+```bash
+npx skills add https://github.com/skmd-sohaib/seo-master/tree/main/skills/seo-master --agent claude-code
+```
+
+To target Codex explicitly:
+
+```bash
+npx skills add https://github.com/skmd-sohaib/seo-master/tree/main/skills/seo-master --agent codex
+```
+
+See the [Skills CLI documentation](https://github.com/vercel-labs/skills#readme) for supported agents and options.
+
+## Antigravity
+
+Antigravity discovers workspace skills from `.agents/skills/`. This repository includes the skill at:
+
+```text
+.agents/skills/seo-master/SKILL.md
+```
+
+**Workspace use:** clone or add this repository to your Antigravity workspace. The skill should be discovered from the repository's `.agents/skills/` directory.
+
+**Manual/global use:** copy the entire `skills/seo-master/` folder into Antigravity's global skills directory:
+
+- `~/.gemini/config/skills/seo-master/` (global Antigravity App/IDE location)
+- `~/.agents/skills/seo-master/` (cross-tool Agent Skills location; availability varies by Antigravity surface)
+
+Restart or refresh the agent if it does not appear, then invoke `/seo-master` or ask the agent to use SEO Master. See [Google's Antigravity skills documentation](https://antigravity.google/docs/skills/).
+
+## Claude Code
+
+Use the Skills CLI command above, or copy the entire `skills/seo-master/` folder to:
+
+- Project: `.claude/skills/seo-master/`
+- Personal: `~/.claude/skills/seo-master/`
+
+Invoke it with `/seo-master`, or describe an SEO task and let Claude Code select it when relevant. See [Claude Code skills documentation](https://code.claude.com/docs/en/skills).
+
+## Codex
+
+Use the Skills CLI command above, or copy the entire `skills/seo-master/` folder to `.agents/skills/seo-master/` in your project. See the [Codex skills documentation](https://developers.openai.com/codex/skills/).
+
 ## Repository layout
 
 ```text
 seo-master/
+├── .agents/skills/seo-master/   # Antigravity workspace discovery
+├── skills/seo-master/           # Canonical package for Skills CLI installs
+├── .github/                     # Issue and pull-request templates
 ├── README.md
 ├── LICENSE
 ├── CONTRIBUTING.md
 ├── CODE_OF_CONDUCT.md
 ├── SECURITY.md
-├── CHANGELOG.md
-├── .github/
-│   ├── ISSUE_TEMPLATE/
-│   └── PULL_REQUEST_TEMPLATE.md
-└── skills/
-    └── seo-master/
-        ├── SKILL.md
-        └── references/
+└── CHANGELOG.md
 ```
 
-## Install
-
-The canonical skill folder is `skills/seo-master/`. Copy that folder into the skill discovery directory used by your agent. Discovery paths and invocation syntax vary by client and version; consult that agent's current documentation.
-
-Common project-level locations include:
-
-| Agent/client | Example project-level location |
-|---|---|
-| Claude Code | `.claude/skills/seo-master/` |
-| Codex | `.agents/skills/seo-master/` |
-| Other Agent Skills-compatible clients | Use the client's documented skill directory |
-
-Then ask the agent to use `seo-master`, or use its native skill invocation syntax if available.
+The two skill directories contain the same skill and reference files for compatibility with different discovery conventions. Keep them synchronized when contributing changes.
 
 ## Example prompt
 
@@ -78,8 +116,8 @@ Issues, corrections, framework-specific examples, and tested improvements are we
 
 ## License
 
-This project is released under the MIT License. See [LICENSE](LICENSE). Replace the copyright placeholder in `LICENSE` with the actual copyright holder before publishing.
+Released under the MIT License. See [LICENSE](LICENSE). Copyright © SK MD SOHAIB.
 
 ## Acknowledgements
 
-This project uses the Agent Skills folder convention: a `SKILL.md` file with optional references and supporting resources. See the [Agent Skills specification](https://agentskills.io/specification).
+SEO Master follows the open [Agent Skills specification](https://agentskills.io/specification).

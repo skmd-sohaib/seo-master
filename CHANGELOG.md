@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+- Add `.agents/skills/seo-master/` for Antigravity workspace discovery.
+- Document Skills CLI installation and agent-specific setup paths.
+- Clarify the two synchronized skill package locations.
+
+
 ## 1.0.0 - 2026-12-26
 
 - Initial public release of SEO Master.
