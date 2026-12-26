@@ -1,7 +1,7 @@
 ---
 name: Bug report
 about: Report a reproducible problem with SEO Master
- title: "[Bug]: "
+title: "[Bug]: "
 labels: bug
 assignees: ""
 ---
